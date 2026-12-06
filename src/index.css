@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@media print {
+  /* Override application container clipping so the browser can print multi-page documents */
+  html, body, #root, .h-screen, main, [class*="overflow-"] {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    position: static !important;
+  }
+
+  /* Hide app navigation chrome during direct page prints */
+  header, footer, aside, #erp-left-sidebar, .no-print, [data-no-print="true"] {
+    display: none !important;
+  }
+
+  /* Ensure background colors and borders render on paper */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

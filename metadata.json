@@ -1,0 +1,6 @@
+{
+  "name": "SQL Anywhere 11 Retail ERP & Local Inventory System",
+  "description": "Desktop-based local inventory, 3-level chart of accounts, automated ledger posting, sales, purchases, cash book, bank book, and cheque management system based on SQL Anywhere 11 architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
